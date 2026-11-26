@@ -11,8 +11,7 @@
   "directory": "chars/Cowpens",
   "image": "Covers/Cowpens.png",
   "pmx": "Bunny Girl 2 Cowpens NANODA-SP.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 191018,
@@ -26,8 +25,7 @@
   "directory": "chars/Cowpens",
   "image": "Covers/Cowpens.png",
   "pmx": "Maidoutfit USS Cowpens  ver1.0  NANODA-SP.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 191019,
@@ -41,8 +39,7 @@
   "directory": "chars/Cowpens",
   "image": "Covers/Cowpens.png",
   "pmx": "USS Cowpens  ver1.0  NANODA-SP.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 191020,
@@ -56,8 +53,7 @@
   "directory": "chars/Evanescia",
   "image": "Covers/Evanescia.png",
   "pmx": "緋英Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 191021,
@@ -71,8 +67,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "阿尔萨斯_盛夏的圣迹 FFNF Alsace_Heat-Beating Summer Sacrament【碧蓝航线】.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 191022,
@@ -86,8 +81,7 @@
   "directory": "chars/Friedrich",
   "image": "Covers/Friedrich.png",
   "pmx": "Friedrich_OL_v1.05.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 191023,
@@ -101,7 +95,6 @@
   "directory": "chars/Friedrich1",
   "image": "Covers/Friedrich1.png",
   "pmx": "KMS Friedrich der Große_Boudoir's Lingering Flame1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  }
 ]
