@@ -11,8 +11,7 @@
   "directory": "chars/Corin",
   "image": "Covers/Corin.png",
   "pmx": "Corin_Wickes_momoer_edit1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190023,
@@ -26,8 +25,7 @@
   "directory": "chars/Cowpens",
   "image": "Covers/Cowpens.png",
   "pmx": "Bunny Girl 1 Cowpens NANODA-SP.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190024,
@@ -41,8 +39,7 @@
   "directory": "chars/Denia",
   "image": "Covers/Denia.png",
   "pmx": "软雾私语 - 达妮娅1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190025,
@@ -56,8 +53,7 @@
   "directory": "chars/Dialyn",
   "image": "Covers/Dialyn.png",
   "pmx": "绝区零-琉音-R18_by_SPDD.ver1,0.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190026,
@@ -71,8 +67,7 @@
   "directory": "chars/Ellen",
   "image": "Covers/Ellen.png",
   "pmx": "Ellen_Joe_1.03.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190027,
@@ -86,8 +81,7 @@
   "directory": "chars/Eula",
   "image": "Covers/Eula.png",
   "pmx": "Eula Pizza Hat R18 Vr 1.2.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190028,
@@ -101,8 +95,7 @@
   "directory": "chars/Evanescia",
   "image": "Covers/Evanescia.png",
   "pmx": "緋英 Ver1.0 fix.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190029,
@@ -116,8 +109,7 @@
   "directory": "chars/Evelyn",
   "image": "Covers/Evelyn.png",
   "pmx": "Evelyn Yogapants R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190030,
@@ -131,8 +123,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "FFNF Alsace_Heat-Beating Summer Sacrament【碧蓝航线】.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190031,
@@ -146,8 +137,7 @@
   "directory": "chars/Focalors",
   "image": "Covers/Focalors.png",
   "pmx": "Focalors [vr 1.0] R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190032,
@@ -161,8 +151,7 @@
   "directory": "chars/Friedrich",
   "image": "Covers/Friedrich.png",
   "pmx": "Friedrich_BaseBody_v1.05.pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  },
  {
   "id": 190033,
@@ -176,7 +165,6 @@
   "directory": "chars/Furina",
   "image": "Covers/Furina.png",
   "pmx": "Furina R18 vr 1.10[Genshin Impact ].pmx",
-  "base": "https://carlutic.github.io/paperplane_6/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_6/"
  }
 ]
